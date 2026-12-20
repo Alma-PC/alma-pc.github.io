@@ -1,6 +1,8 @@
 ---
-title: "Mutational Signatures on Bladder Cancer"
-excerpt: "Elucidating mutational signatures in bladder cancer to better understand environmental interactions in carcinogenesis among patients from underrepresented communities."
+title: "Mutational Signatures in Bladder Cancer"
+excerpt: "Testing whether somatic mutational signatures can serve as biomarkers of environmental exposure in bladder cancer, in patients from underrepresented communities."
 collection: portfolio
 ---
-I led a research project focused on elucidating mutational signatures in cancer to better understand environmental interactions in the carcinogenesis of bladder cancer. I evaluated the somatic mutational landscape of tumor samples from patients with environmental exposures within Latino populations, leveraging both epidemiological and genomic approaches. My findings revealed similar mutational patterns supported by genomic analysis of the Bladder Cancer TCGA dataset.
+I led a first-author project testing whether somatic mutational signatures could serve as candidate biomarkers of an environmental exposure in bladder cancer. I characterized the somatic mutational landscape of tumors from Latino patients with the exposure and compared it with the TCGA bladder cancer cohort.
+
+This work is part of my dissertation, which also proposes a framework for evaluating genomic and epidemiological data together as a future direction. Findings were presented at the AACR Annual Meeting 2022, and a manuscript is in preparation (see [Publications](/publications/)).

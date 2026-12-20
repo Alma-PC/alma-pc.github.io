@@ -8,12 +8,12 @@ redirect_from:
   - /about.html
 ---
 
-<br/><img src='/images/DSCF9303.jpg'>
+<br/><img src='/images/DSCF9303.jpg' alt='Alma Poceros-Coba'>
 
 
-I'm a cancer genomics scientist (PhD in Genetics and Genomics, UC Davis, 2026) passionate about understanding how environmental exposures drive cancer disparities. My work integrates patient-derived models, NGS, and computational genomics: I built CRISPR-Cas9 disease models and new cell lines to study genomic instability, and combined tumor sequencing with epidemiological data to identify arsenic-associated mutational signatures in bladder cancer within Latino communities—a cause that hits close to my heart.
+I'm a cancer genomics scientist (PhD in Genetics and Genomics, UC Davis, 2026) interested in how environmental exposures and where people live shape cancer risk and disparities. During my PhD I established patient-derived cell lines and CRISPR-Cas9 models to study genomic instability and drug sensitivity, and I characterized the somatic mutational landscape of bladder tumors from patients with environmental exposures, benchmarked against TCGA. I also used SEER registry data and regression models to study rural–urban differences in bladder cancer incidence across ethnic groups.
 
-Along the way, I've developed and refined my skills in techniques like NGS, RNA-seq, CRISPR-Cas9, 3D organoid culture and genomic data analysis, using tools like DRAGEN, R, and Python. What truly drives me is the opportunity to mentor the next generation of researchers and foster collaborations that help bridge the gap toward precision health and cancer equity.
+My toolkit spans the bench and the computer: NGS library preparation, RNA-seq, CRISPR-Cas9, 2D/3D and organoid culture, and genomic data analysis in R, Python and Snakemake. Next, I want to work on what makes a tumor respond, or fail to respond, to treatment, and on the models that predict it. I also care about mentoring and about communicating science in English and Spanish.
 
 **I am currently open to scientist and postdoctoral positions in the San Francisco Bay Area and Sacramento.**
 

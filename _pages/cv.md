@@ -30,12 +30,13 @@ Professional experience
 **Doctoral Researcher, Cancer Genomics**  
 *Carvajal-Carmona Lab, University of California, Davis | Davis, CA, US | Sep 2019 - Feb 2026*  
 
-* Co-led genomic instability research in cancer patients, establishing several patient-derived cell lines and designing CRISPR/Cas9 models to map mutation burden and drug sensitivity.
+* Led a first-author project testing somatic mutational signatures as candidate biomarkers of environmental exposure in bladder cancer, from tumor sequencing data to presented findings (AACR 2022; manuscript in preparation).
+* Characterized the somatic mutational landscape of bladder tumors from Latino patients and benchmarked recurrent mutations against the TCGA bladder cancer cohort.
+* Co-led research on genomic instability in cancer patients, establishing new cell lines and designing CRISPR-Cas9 models to study the genomic landscape and drug sensitivity.
+* Analyzed SEER registry data with regression models to evaluate rural–urban differences in bladder cancer incidence across ethnic groups (manuscript in preparation).
+* Proposed a framework for jointly evaluating genomic and epidemiological data in bladder cancer as a future direction of the dissertation.
 * Co-authored gastric cancer disparities research, including preclinical studies of chemotherapies and targeted therapies and patient-derived models from racial/ethnic minority patients.
-* Trained nine researchers in NGS library prep, 3D organoid culture and computational genomics workflows in R and Python.
-* Led mutational signature analysis linking arsenic exposure to bladder cancer etiology, integrating tumor sequencing with epidemiological data and presenting findings at AACR and Stanford.
-* Evaluated the somatic mutational landscape of tumor samples from patients exposed to arsenic in drinking water in Latino populations, and confirmed similar patterns in the TCGA bladder cancer dataset.
-* Built analyses in R and Python that combine genomic and epidemiological data.
+* Trained nine researchers in NGS library preparation, 3D organoid culture and computational genomics workflows in R and Python.
 
 **Molecular Biology Researcher (Volunteer)**  
 *Heyer Lab, University of California, Davis | Davis, CA, US | Jan 2019 - Jul 2019*  
@@ -59,10 +60,16 @@ Skills
 
 * **Organoids and disease models:** patient-derived models, 3D organoids, new cell line establishment, drug sensitivity, preclinical testing of chemotherapies and targeted therapies
 * **Cell and molecular biology:** CRISPR-Cas9 disease models, 2D/3D cell culture, cloning, genotyping, Western blot, high-throughput DNA repair assays (yeast), tissue processing (clinical and preclinical)
-* **Genomics:** NGS library preparation and sequencing, RNA-seq, gene expression profiling, somatic mutational signature analysis, Illumina DRAGEN and in-house pipelines
-* **Data analysis:** R, Python, SAS, JMP; biostatistics; analysis of large genomic datasets, including public data (TCGA); integration of genomic and epidemiological data
+* **Genomics:** NGS library preparation, RNA-seq, gene expression profiling, somatic mutational signature analysis, Illumina DRAGEN and in-house pipelines
+* **Data analysis:** R, Python, SAS, JMP; biostatistics; analysis of large genomic datasets, including public data (TCGA); genomic and epidemiological data analysis (SEER, regression models)
+* **Workflows and reproducibility:** Snakemake, Bash, Git/GitHub, conda, Linux command line and HPC
 * **Quality and compliance:** GMP, compliance audits, corrective action documentation
 * **Languages:** English and Spanish
+
+Portfolio projects (public data)
+======
+
+* **WES/WGS variant-calling workflow:** reproducible Snakemake pipeline from raw FASTQ to a VEP-annotated variant table (BWA-MEM2, GATK, Ensembl VEP), with pinned environments and CI, on a public Genome in a Bottle subset. [Code](https://github.com/Alma-PC/WES_WGS_Pipeline_demo) · [Article](/articles/fastq-to-integrated-variant-data/)
 
 Awards and fellowships
 ======
