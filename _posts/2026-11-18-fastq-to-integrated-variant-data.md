@@ -53,7 +53,7 @@ Three habits turn a set of commands into a workflow someone else can rerun.
 
 ## Try it yourself
 
-A pipeline is easiest to understand by running it. The companion demo repository applies this workflow to a small, public reference dataset that runs on a laptop, with a step-by-step README and an example of joining the variant table with a sample sheet. It is a technical demonstration only: it draws no biological conclusions.
+A pipeline is easiest to understand by running it. The companion demo repository applies this workflow to a small, public reference dataset that runs on a laptop. It swaps DRAGEN and ANNOVAR for open tools (BWA-MEM2, GATK HaplotypeCaller and Ensembl VEP) so anyone can run it without a license, with a step-by-step README and an example of joining the variant table with a sample sheet. It is a technical demonstration only: it draws no biological conclusions.
 
 Demo repository: [github.com/Alma-PC/WES_WGS_Pipeline_demo](https://github.com/Alma-PC/WES_WGS_Pipeline_demo)
 
@@ -72,6 +72,8 @@ Ewels, P., Magnusson, M., Lundin, S., & Käller, M. (2016). MultiQC: Summarize a
 Huber, W., Carey, V. J., Gentleman, R., et al. (2015). Orchestrating high-throughput genomic analysis with Bioconductor. *Nature Methods, 12*(2), 115–121. https://doi.org/10.1038/nmeth.3252
 
 Mayakonda, A., Lin, D.-C., Assenov, Y., et al. (2018). Maftools: Efficient and comprehensive analysis of somatic variants in cancer. *Genome Research, 28*(11), 1747–1756. https://doi.org/10.1101/gr.239244.118
+
+McLaren, W., Gil, L., Hunt, S. E., et al. (2016). The Ensembl Variant Effect Predictor. *Genome Biology, 17*, 122. https://doi.org/10.1186/s13059-016-0974-4
 
 McKenna, A., Hanna, M., Banks, E., et al. (2010). The Genome Analysis Toolkit: A MapReduce framework for analyzing next-generation DNA sequencing data. *Genome Research, 20*(9), 1297–1303. https://doi.org/10.1101/gr.107524.110
 
